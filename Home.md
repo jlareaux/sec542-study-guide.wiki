@@ -22,7 +22,7 @@ View the...
 
 ---
 
-<a id="user-content-table-of-contents"></a><a id="table-of-contents"></a><a name="table-of-contents"></a>
+<a id="table-of-contents"></a><a name="table-of-contents"></a>
 
 Table of Contents:
 - [542.1 Introduction and Information Gathering](#5421-introduction-and-information-gathering)
