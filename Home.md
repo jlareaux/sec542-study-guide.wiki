@@ -22,7 +22,7 @@ View the...
 
 ---
 
-Table of Contents: <a id="user-content-table-of-contents"></a>
+### Table of Contents
 - [542.1 Introduction and Information Gathering](#5421-introduction-and-information-gathering)
    - [DNS Harvesting](#dns-harvesting)
    - [Examining HTTP Requests and Responses](#examining-http-requests-and-responses)
@@ -683,7 +683,7 @@ See the [Appendix](appendix), [Cheatsheets](cheatsheets), [Glossary](glossary), 
 <!-- Referenced Internal Links -->
 
 [↑a]: #sec542-exercises (Top of page ↑)
-[↑b]: #user-content-table-of-contents (Table of Contents ➹)
+[↑b]: #table-of-contents (Table of Contents ➹)
 [§a]: #enabling-a-proxy (Enable your Interception Proxy)
 [§b]: #disabling-a-proxy (Disable your Interception Proxy)
 
