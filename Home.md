@@ -148,7 +148,7 @@ View the...
       - Using *Nmap:* `$ nmap -sL 192.168.1.0/24| grep \`
          - Lists(`-sL`) every address from 192.168.1.0 to 192.168.1.255. Append `| grep \` to filter the output.
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Examining HTTP Requests and Responses
 - **Index** - b *1* p *134-141*
@@ -177,7 +177,7 @@ View the...
             4. Right-click on *POST /form_auth/login.php* and select *Follow TCP stream*.
                - Note the lack of *User-Agent*, *Accept-* headers and other fields.
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Testing HTTPS
 - **Index** - b *1* p *153-157*
@@ -194,7 +194,7 @@ View the...
             - heart.bleed: `$ grep "\- E" /tmp/heart.bleed.nmap`
                - The cipher is *TSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA*.
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Exploiting Heartbleed
 - **Index** - b *1* p *165-173*
@@ -227,7 +227,7 @@ View the...
       - View the printable strings: `$ strings dump.bin`
          - The above command assumes 'dump.bin' is in the working directory
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 542.2 Configuration, Identity and Authentication Testing
 ---
@@ -256,7 +256,7 @@ View the...
          - Example, *robots.txt* detection:
             - *http-robots.txt.nse:* `$ nmap --script=http-robots.txt www.sec542.org`
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Shellshock
 - **Index** - b *2* p *38-49*
@@ -279,7 +279,7 @@ View the...
          - Syntax: `$ curl -A "<User-Agent>" <URL>`
    - When injecting commands, the full path to the command must be used
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Spidering
 - **Index** - b *2* p *65-75*
@@ -310,7 +310,7 @@ View the...
       - Run: `$ ./cewl.rb http://sec542.org`
       - Write the results to a file`-w ~/cewl_wordlist`
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### ZAP Forced Browse
 - **Index** - b *2* p *82-89*
@@ -325,7 +325,7 @@ View the...
          - select *Open URL in Browser*
    - [Disable ZAP][§b]
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Burp Fuzzing
 - **Index** - b *2* p *97-106*
@@ -363,7 +363,7 @@ View the...
                - The cracked password is *letmein*.
    - [Disable Burp][§b]
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Directory Browsing
 - **Index** - b *2* p *115-131*
@@ -416,7 +416,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Authentication
 - **Index** - b *2* p *154-173*
@@ -428,7 +428,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Username Harvesting
 - **Index** - b *2* p *184-201*
@@ -440,7 +440,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 542.3 Injection
 ---
@@ -455,7 +455,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Command Injection
 - **Index** - b *2* p *45-55*
@@ -467,7 +467,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Local/Remote File Inclusion
 - **Index** - b *2* p *65-77*
@@ -479,7 +479,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Error-Based SQLi
 - **Index** - b *2* p *118-127*
@@ -491,7 +491,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### sqlmap + ZAP
 - **Index** - b *2* p *167-182*
@@ -503,7 +503,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 542.4 JavaScript and XSS
 ---
@@ -518,7 +518,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Reflective XSS
 - **Index** - b *4* p *48-53*
@@ -530,7 +530,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### HTML Injection
 - **Index** - b *4* p *75-95*
@@ -542,7 +542,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### BeEf
 - **Index** - b *4* p *116-128*
@@ -554,7 +554,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### AJAX XSS
 - **Index** - b *4* p *155-173*
@@ -566,7 +566,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 542.5 CSRF, Logic Flaws and Advanced Tools
 ---
@@ -581,7 +581,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Mobile MITM
 - **Index** - b *2* p *30-45*
@@ -593,7 +593,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Python
 - **Index** - b *2* p *58-64*
@@ -605,7 +605,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### WPScan
 - **Index** - b *2* p *68-78*
@@ -617,7 +617,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### w3af
 - **Index** - b *2* p *93-100*
@@ -629,7 +629,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Metasploit
 - **Index** - b *2* p *117-125*
@@ -641,7 +641,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### When Tools Fail
 - **Index** - b *2* p *133-144*
@@ -653,7 +653,7 @@ View the...
             - :information_source: ...
          - Subsequent Parent Step:
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 Common Tasks
 ---
@@ -667,18 +667,12 @@ Small shared tasks consisting of common steps performed in exercises.
       - *Proxy Selector* > select *[proxy name]*
       - Visit the target site to prime the proxy with some traffic.
 
-[:point_up:][↑b]
+[:top:][↑b]
 
 ### Disabling a Proxy
 - Use **Firefox** > *Proxy Selector* > select *No Proxy*
 
-[:point_up:][↑b]
-
----
-
-See the [Appendix](appendix), [Cheatsheets](cheatsheets), [Glossary](glossary), [Index](index) or [Outline](outline).
-
-[:point_up:][↑b]
+[:top:][↑b]
 
 <!-- Referenced Internal Links -->
 
