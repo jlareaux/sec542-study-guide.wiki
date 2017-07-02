@@ -22,9 +22,7 @@ View the...
 
 ---
 
-<a id="table-of-contents"></a><a name="table-of-contents"></a>
-
-Table of Contents:
+Table of Contents: <a id="user-content-table-of-contents"></a>
 - [542.1 Introduction and Information Gathering](#5421-introduction-and-information-gathering)
    - [DNS Harvesting](#dns-harvesting)
    - [Examining HTTP Requests and Responses](#examining-http-requests-and-responses)
